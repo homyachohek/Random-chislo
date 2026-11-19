@@ -1,0 +1,11 @@
+import random
+numbers = (random.randint(1, 9))
+numbers2 = 0
+while numbers2 != numbers:
+    numbers2 = int(input(">"))
+    if numbers < numbers2:
+        print ("Моё число меньше!")
+    elif numbers >numbers2:
+        print ("Моё число больше!")
+    else:
+        print ("Ты победил!")
